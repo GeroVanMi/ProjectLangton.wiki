@@ -4,7 +4,7 @@
 ### Issues erledigt
 * Arbeitsjournal erstellen
 ### Issues vorangebracht
--
+
 ### Reflexion
--
+
 ***
