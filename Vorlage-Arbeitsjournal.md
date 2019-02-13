@@ -1,3 +1,4 @@
+[Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal `Name`
 
 ## Datum 2
