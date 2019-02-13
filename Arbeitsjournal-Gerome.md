@@ -3,10 +3,13 @@
 
 ## 13.02.2019
 ### Erledigt
-* Arbeitsjournal erstellen
+* Arbeitsjournal erstellt
     * Ich habe eine Vorlage für das Arbeitsjournal erstellt.
+* UML-Diagramm updated
+* JavaDocs für Ant-Klasse und Helper-Klassen erstellt
 ### Planung
 * View & Controller implementieren
+* JavaDoc erweitern
 ### Reflexion
 * Ich habe die Wiki-Funktion von Github kennen gelernt.
 ***
