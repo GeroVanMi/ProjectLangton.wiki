@@ -1,11 +1,11 @@
 # Arbeitsjournal Gerome
 
 ## 13.02.2019
-### Issues erledigt
+### Erledigt
 * Arbeitsjournal erstellen
     * Ich habe mein Arbeitsjournal und eine Vorlage dafür erstellt.
-### Issues vorangebracht
-* Keine.
+### Planung
+* -
 ### Reflexion
 * Ich habe die Wiki-Funktion von Github kennen gelernt.
 ***
