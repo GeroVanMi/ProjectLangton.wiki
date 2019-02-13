@@ -1,4 +1,4 @@
-# Arbeitsjournal `Name`
+# Arbeitsjournal Gerome
 
 ## 13.02.2019
 ### Issues erledigt
