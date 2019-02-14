@@ -1,6 +1,16 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
-
+## 14.02.2019
+### Erledigt
+* Playground View erstellt
+* PlaygroundController erstellt
+* Spielfeld kann angezeigt werden
+### Planung
+* Controller vollständig implementieren
+* Auto-Resize des Playgrounds implementieren
+### Reflexion
+* Keine 
+***
 ## 13.02.2019
 ### Erledigt
 * Arbeitsjournal erstellt
