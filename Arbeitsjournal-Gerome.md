@@ -8,6 +8,7 @@
 ### Planung
 * Controller vollständig implementieren
 * Auto-Resize des Playgrounds implementieren
+* JavaDoc für View und View-Controller erstellen
 ### Reflexion
 * Keine 
 ***
