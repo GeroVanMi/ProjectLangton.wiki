@@ -5,8 +5,10 @@
 * JavaDoc für View und View-Controller erstellt.
 * Algorithm Klasse erstellt.
 * Anzeige für Ameise auf der View erstellt.
+* JavaDoc für Algorithm Klasse erstellt.
 ### Planung
-* JavaDoc für Algorithm Klasse erstellen.
+* Ameisen-Icon für alle Richtungen und in mehreren Farben zeichnen.
+* Ameisen-Icon in der View anzeigen.
 ### Reflexion
 * Ich habe gelernt, dass man nicht von einem Thread auf ein Runnable zugreifen kann. 
 * Ich habe erfahren, dass man ein JavaFx-Image mit `graphicsContext.drawImage()` auf einen Canvas zeichnen kann.
