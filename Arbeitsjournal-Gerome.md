@@ -1,5 +1,13 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
+## 15.02.2019
+### Erledigt
+* JavaDoc für View und View-Controller erstellt.
+### Planung
+* Ameisen-Manager und Algorithm Klassen erstellen.
+### Reflexion
+* Keine 
+***
 ## 14.02.2019
 ### Erledigt
 * Playground View erstellt
