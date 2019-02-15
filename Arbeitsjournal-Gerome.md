@@ -11,7 +11,7 @@
 * Ich habe gelernt, dass man nicht von einem Thread auf ein Runnable zugreifen kann. 
 * Ich habe erfahren, dass man ein JavaFx-Image mit `graphicsContext.drawImage()` auf einen Canvas zeichnen kann.
 * Ich habe es nicht hingekriegt einen Thread zu pausieren und anschliessend wieder zu starten. Ich bin daher auf
-  Timeline von `javafx.animation.Timeline` umgestiegen.
+  Timeline von `javafx.animation.Timeline` umgestiegen, um die Ticks im Algorithmus zu verwalten.
 ***
 ## 14.02.2019
 ### Erledigt
