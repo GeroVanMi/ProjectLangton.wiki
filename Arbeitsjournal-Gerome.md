@@ -6,6 +6,7 @@
 * Algorithm Klasse erstellt.
 * Anzeige für Ameise auf der View erstellt.
 * JavaDoc für Algorithm Klasse erstellt.
+* Style sheets erstellt.
 ### Planung
 * Ameisen-Icon für alle Richtungen und in mehreren Farben zeichnen.
 * Ameisen-Icon in der View anzeigen.
