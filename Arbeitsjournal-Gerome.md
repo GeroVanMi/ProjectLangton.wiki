@@ -14,7 +14,7 @@
 * Ich habe erfahren, dass man ein JavaFx-Image mit `graphicsContext.drawImage()` auf einen Canvas zeichnen kann.
 * Ich habe es nicht hingekriegt einen Thread zu pausieren und anschliessend wieder zu starten. Ich bin daher auf
   Timeline von `javafx.animation.Timeline` umgestiegen, um die Ticks im Algorithmus zu verwalten.
-* Ich hatte einige Probleme mit dem Rotieren von Ameisen auf dem Canvas. Konnte das Problem mithilfe von StackOverflow lösen. Credits an Jewelsea: https://stackoverflow.com/questions/33613664/javafx-drawimage-rotated?rq=1
+* Ich hatte einige Probleme mit dem Rotieren von Ameisen auf dem Canvas. Konnte das Problem mithilfe von   StackOverflow lösen. Credits an Jewelsea: https://stackoverflow.com/questions/33613664/javafx-drawimage-rotated?rq=1
 ***
 ## 14.02.2019
 ### Erledigt
