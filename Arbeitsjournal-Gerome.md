@@ -3,10 +3,11 @@
 ## 15.02.2019
 ### Erledigt
 * JavaDoc für View und View-Controller erstellt.
+* Algorithm Klasse erstellt.
 ### Planung
-* Ameisen-Manager und Algorithm Klassen erstellen.
+* JavaDoc für Algorithm Klasse erstellen.
 ### Reflexion
-* Keine 
+* Ich habe gelernt, dass man nicht von einem Thread auf ein Runnable zugreifen kann. 
 ***
 ## 14.02.2019
 ### Erledigt
