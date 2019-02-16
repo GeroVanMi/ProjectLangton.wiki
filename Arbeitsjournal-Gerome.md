@@ -5,11 +5,15 @@
 * Ich habe die Bewegung der Ameisen implementiert.
 * Die Felder wechseln nun die Farbe, wenn eine Ameise sich darüber bewegt.
 * Die Ameisen ändern ihre Richtung, basierend auf der Farbe des Feldes.
+* Bei jedem Tick wird nun nicht mehr die ganze Map neu geladen, sondern nur noch die drei Felder um jede Ameise   herum.
+* Screens controller implementiert.
 ### Planung
 * Das Feld automatisch vergrössern, wenn eine Ameise den Rand erreicht.
 * Die Richtung mithilfe von Grad angeben.
+* 
 ### Reflexion
 * Ich hatte einige kleine Syntax-Fehler im Zusammenhang mit JavaFx.
+* Ich habe die Trennung zwischen View und Controller nicht eingehalten, weshalb ich anschliessend fehlerhaft programmiert habe.
 ***
 ## 15.02.2019
 ### Erledigt
