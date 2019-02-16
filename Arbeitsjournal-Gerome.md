@@ -2,11 +2,14 @@
 # Arbeitsjournal Gerome
 ## 16.02.2019
 ### Erledigt
-* 
+* Ich habe die Bewegung der Ameisen implementiert.
+* Die Felder wechseln nun die Farbe, wenn eine Ameise sich darüber bewegt.
+* Die Ameisen ändern ihre Richtung, basierend auf der Farbe des Feldes.
 ### Planung
-* 
+* Das Feld automatisch vergrössern, wenn eine Ameise den Rand erreicht.
+* Die Richtung mithilfe von Grad angeben.
 ### Reflexion
-* 
+* Ich hatte einige kleine Syntax-Fehler im Zusammenhang mit JavaFx.
 ***
 ## 15.02.2019
 ### Erledigt
