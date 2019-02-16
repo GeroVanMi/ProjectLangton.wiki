@@ -1,5 +1,13 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
+## 16.02.2019
+### Erledigt
+* 
+### Planung
+* 
+### Reflexion
+* 
+***
 ## 15.02.2019
 ### Erledigt
 * JavaDoc für View und View-Controller erstellt.
