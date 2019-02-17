@@ -2,7 +2,7 @@
 # Arbeitsjournal Gerome
 ## 16.02.2019
 ### Erledigt
-* Ich habe den Algorithmus zu Testzwecken zu einer Art Mapgenerator umfunktioniert, indem ich verschiedene Farben verwendet habe. [Wiki Eintrag](https://github.com/GeroVanMi/ProjectLangton/wiki/Map-Generator)
+* Ich habe den Algorithmus zu Testzwecken zu einer Art Mapgenerator umfunktioniert, indem ich verschiedene Farben verwendet habe. [Map Generator](https://github.com/GeroVanMi/ProjectLangton/wiki/Map-Generator)
 ### Planung
 * Festlegen, welche Funktionen eingebaut werden
 * Dem Benutzer die Möglichkeit geben, verschiedene Parameter einzustellen
