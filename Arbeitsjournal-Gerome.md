@@ -7,6 +7,7 @@
 * Festlegen, welche Funktionen eingebaut werden
 * Dem Benutzer die Möglichkeit geben, verschiedene Parameter einzustellen
 * Ameisen per Knopfdruck erstellbar machen
+* JavaDoc erweitern
 ### Reflexion
 * Keine.
 ***
