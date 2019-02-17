@@ -9,7 +9,7 @@
 * Ameisen per Knopfdruck erstellbar machen
 * JavaDoc erweitern
 ### Reflexion
-* Keine.
+* Keine
 ***
 ## 16.02.2019
 ### Erledigt
