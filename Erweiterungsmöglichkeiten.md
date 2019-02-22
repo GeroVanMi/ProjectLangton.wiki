@@ -13,3 +13,6 @@ Die Ameisen können verwendet werden, um eine Inselähnliche Karte zu erstellen.
 # Möglichkeit 3: Geometrische Figuren
 * Geometrische Muster finden & reproduzierbar machen
 * Kompliziert (vllt. unmöglich für unser Projekt)
+
+# Möglichkeit 4: Logische Gates (Rechner)
+*
