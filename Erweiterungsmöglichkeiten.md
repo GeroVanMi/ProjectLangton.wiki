@@ -3,7 +3,6 @@ Die Ameisen können verwendet werden, um eine Inselähnliche Karte zu erstellen.
 * Sinnvolle Farben für Kartengeneration
 * Highways / Unpassende Muster unterdrücken
 * Höhenunterschiede generieren
-* F
 
 # Möglichkeit 2: Spiel (mobile Version)
 * Benutzerfreundlichkeit
