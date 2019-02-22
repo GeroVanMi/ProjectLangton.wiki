@@ -1,6 +1,6 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
-## 16.02.2019
+## 17.02.2019
 ### Erledigt
 * Ich habe den Algorithmus zu Testzwecken zu einer Art Mapgenerator umfunktioniert, indem ich verschiedene Farben verwendet habe. [Map Generator](https://github.com/GeroVanMi/ProjectLangton/wiki/Map-Generator)
 ### Planung
