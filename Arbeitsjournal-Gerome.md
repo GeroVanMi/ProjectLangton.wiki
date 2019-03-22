@@ -2,7 +2,7 @@
 # Arbeitsjournal Gerome
 ## 22.03.2019
 ### Erledigt
-* 
+* Ameisen können nun vom Benutzer erstellt werden.
 ### Planung
 * 
 ### Reflexion
