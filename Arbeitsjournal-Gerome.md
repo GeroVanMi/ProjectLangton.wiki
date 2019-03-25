@@ -4,9 +4,9 @@
 ### Erledigt
 * Ameisen können nun vom Benutzer erstellt werden.
 ### Planung
-* 
+* Einstellungsfenster erstellen.
 ### Reflexion
-* 
+* Keine
 ***
 ## 17.02.2019
 ### Erledigt
