@@ -1,5 +1,18 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
+## 28.03.2019
+### Erledigt
+* Einstellungsfenster erstellt.
+* Confirmation Box implementiert.
+* Torus-Einstellung implementiert.
+* Ameisen-Ansicht-Einstellung implementiert.
+### Planung
+* Styles anpassen.
+* Regelsets planen.
+### Reflexion
+* Ich habe gelernt, wie man ein Einstellungsfenster erstellt.
+* Ich habe gelernt, wie man Abfragen erstellt, bevor ein Fenster geschlossen wird.
+***
 ## 22.03.2019
 ### Erledigt
 * Ameisen können nun vom Benutzer erstellt werden.
