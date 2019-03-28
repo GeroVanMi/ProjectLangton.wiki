@@ -10,6 +10,7 @@
 * Styles anpassen.
 * Regelsets planen.
 * Pause-Knopf implementieren.
+* Einstellungs-Fenster an MVC anpassen
 ### Reflexion
 * Ich habe gelernt, wie man ein Einstellungsfenster erstellt.
 * Ich habe gelernt, wie man Abfragen erstellt, bevor ein Fenster geschlossen wird.
