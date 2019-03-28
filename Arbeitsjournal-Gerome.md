@@ -2,10 +2,11 @@
 # Arbeitsjournal Gerome
 ## 28.03.2019
 ### Erledigt
-* Einstellungsfenster erstellt.
+* Einstellungsfenster implementiert.
 * Confirmation Box implementiert.
 * Torus-Einstellung implementiert.
 * Ameisen-Ansicht-Einstellung implementiert.
+* Settings-Controller implementiert.
 ### Planung
 * Styles anpassen.
 * Regelsets planen.
