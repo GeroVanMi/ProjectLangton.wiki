@@ -1,5 +1,16 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
+## 29.03.2019
+### Erledigt
+* Canvas-rendering optimiert
+* Torus-Einstellung dupliziert nun keine Ameisen mehr
+### Planung
+* Styles anpassen
+* Regelsets planen
+* Pause-Knopf implementieren
+### Reflexion
+* 
+***
 ## 28.03.2019
 ### Erledigt
 * Einstellungsfenster implementiert.
@@ -11,7 +22,6 @@
 * Styles anpassen.
 * Regelsets planen.
 * Pause-Knopf implementieren.
-* Einstellungs-Fenster an MVC anpassen
 ### Reflexion
 * Ich habe gelernt, wie man ein Einstellungsfenster erstellt.
 * Ich habe gelernt, wie man Abfragen erstellt, bevor ein Fenster geschlossen wird.
