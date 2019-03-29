@@ -9,7 +9,7 @@
 * Regelsets planen
 * Pause-Knopf implementieren
 ### Reflexion
-* 
+* Ich habe das MVC-Modell repetiert.
 ***
 ## 28.03.2019
 ### Erledigt
