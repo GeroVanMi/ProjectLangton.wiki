@@ -2,9 +2,11 @@
 # Arbeitsjournal Gerome
 ## 05.04.2019
 ### Erledigt
-* Tick-Slider implementiert
+* Tick-Slider in den Einstellungen implementiert
 * Styles erweitert
 * Code optimiert
+* Pause-Funktion bei den Einstellungen implementiert
+* Pause-Knopf implementeirt
 ### Planung
 * Regelsets implementieren
 * JavaDoc erweitern
