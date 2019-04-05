@@ -9,7 +9,7 @@
 * Regelsets implementieren
 * JavaDoc erweitern
 ### Reflexion
-* Ich habe das MVC-Modell repetiert.
+* Ich habe Tick-Slider via Code erstellt
 ***
 ## 29.03.2019
 ### Erledigt
