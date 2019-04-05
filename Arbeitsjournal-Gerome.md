@@ -7,6 +7,7 @@
 * Code optimiert
 ### Planung
 * Regelsets implementieren
+* JavaDoc erweitern
 ## 29.03.2019
 ### Erledigt
 * Canvas-rendering optimiert
