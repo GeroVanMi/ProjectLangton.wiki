@@ -1,13 +1,13 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 
-# Arbeitsjournal `Natalie`#
+# Arbeitsjournal `Natalie`
 
-##05.04.2019##
-###Erledigt###
+##05.04.2019
+###Erledigt
 *Styling Fehlermeldung bei den Einstellungen für die Ameisen.
-###Planung###
+###Planung
 *Einstellungen für Ameise beenden.
-###Reflexion###
+###Reflexion
 *CSS, Lables und Canvas besser kennengelernt.
 
 ## 13.02.2019
