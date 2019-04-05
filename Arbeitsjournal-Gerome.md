@@ -8,6 +8,8 @@
 ### Planung
 * Regelsets implementieren
 * JavaDoc erweitern
+### Reflexion
+* Ich habe das MVC-Modell repetiert.
 ***
 ## 29.03.2019
 ### Erledigt
