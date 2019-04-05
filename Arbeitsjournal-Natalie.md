@@ -1,6 +1,7 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 
-# Arbeitsjournal `Natalie`
+# Arbeitsjournal `Natalie`#
+
 ##05.04.2019##
 ###Erledigt###
 *Styling Fehlermeldung bei den Einstellungen für die Ameisen.
