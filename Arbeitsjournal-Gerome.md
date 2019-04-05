@@ -11,7 +11,7 @@
 * Regelsets implementieren
 * JavaDoc erweitern
 ### Reflexion
-* Ich habe Tick-Slider via Code erstellt
+* Ich habe einen Tick-Slider erstmals via Code erstellt
 ***
 ## 29.03.2019
 ### Erledigt
