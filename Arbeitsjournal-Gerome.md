@@ -1,5 +1,12 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
+## 05.04.2019
+### Erledigt
+* Tick-Slider implementiert
+* Styles erweitert
+* Code optimiert
+### Planung
+* Regelsets implementieren
 ## 29.03.2019
 ### Erledigt
 * Canvas-rendering optimiert
