@@ -1,12 +1,20 @@
 [Home](https://github.com/GeroVanMi/ProjectLangton/wiki)
 # Arbeitsjournal Gerome
+## 07.04.2019
+### Erledigt
+* 
+### Planung
+* 
+### Reflexion
+* Gelernt, wie Objekte mit Constructors interagieren.
+***
 ## 05.04.2019
 ### Erledigt
 * Tick-Slider in den Einstellungen implementiert
 * Styles erweitert
 * Code optimiert
 * Pause-Funktion bei den Einstellungen implementiert
-* Pause-Knopf implementeirt
+* Pause-Knopf implementiert
 ### Planung
 * Regelsets implementieren
 * JavaDoc erweitern
