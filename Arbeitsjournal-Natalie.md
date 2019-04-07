@@ -17,7 +17,13 @@
 * Einstellungen für Ameise beenden.
 ### Reflexion
 * CSS, Lables und Canvas besser kennengelernt.
-
+## 29.03.2019
+### Erledigt
+* Beginnen mit der Erstellung des Fenster für die Einstellungen der einzelnen Ameise.
+### Planung
+* Anpassung der Fehlermeldung bei zu grosser oder zu kleiner Zahl bei den Farben.
+### Reflexion
+* Überprüfen, ob ein Feld leer ist, kann man direkt im TextField und man muss somit keine Bedinung erstellen.
 ## 13.02.2019
 ### Erledigt
 * Klasse Map erstellt
