@@ -5,7 +5,7 @@
 ### Erledigt
 * Styling Einstellungen bis auf ein paar Kleinigkeiten
 ### Planung
-*Das nächste Mal den Titel in die Mitte und den Button weiter nach unten verschieben.
+* Das nächste Mal den Titel in die Mitte und den Button weiter nach unten verschieben.
 ### Reflexion
 * Das Styling erfordert mehr Panes als gedacht.
 * StyleSheets sind sehr nützlich und recht einfach zu verstehen.
